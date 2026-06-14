@@ -1,0 +1,35 @@
+What type(s) do equality and and inequality return?
+
+    They return a bool type but a bool gets printed as 0 and 1 when passed into
+    the cout.
+
+What type does distance return?
+
+    Distance returns a double type as it makes sense to do with the formula
+    which more often than not returns a distance with decimal points
+
+What type does midpoint return?
+
+    Midpoint returns my Point class type by returning a new point with the
+    coordinates of the midpoint between the two points.
+
+Do you like the names of the overloaded operators? Are there any that might
+cause confusion?
+
+    I like the names for the simple operators such as == and * because they
+    follow their typical functions. However the - distance and / midpoint
+    overloads can be confusing as they are the symbols for subtracting and dividing.
+
+Why didn’t we overload operators for less than and greater than?
+
+    I believe we didnt overload for less than and greater than because points
+    cant really be less than or greater than one another and it would be hard
+    to return a useful value even if we made such function that couldnt be down
+    easier with just fetching the x and y values of the points.
+
+Suppose I wanted to overload the greater than or less than operator for the
+Point class. What strategy would you use to order two points?
+
+    I think the easiest strategy to order the two points with the less than
+    and greater than operator is to compare their distances from the origin
+    and use that for the order.
